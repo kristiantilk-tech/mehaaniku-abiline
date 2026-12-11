@@ -1,8 +1,5 @@
 # Mehaaniku abiline
 
-Muruniiduk.ee töökoja mehaaniku häälabilise väljalasked.
+**Kasutusest maas (11.12.2026).** Varuosade otsing, joonised ja laoseis on nüüd Töökoja programmis.
 
-Pakett on krüpteeritud – programmi avamiseks on vaja töökoja uuenduste võtit, mida siin hoidlas ei ole.
-Seadeid, võtmeid ega paroole siin ei hoita.
-
-Paigaldus töökoja arvutisse: käivita **Paigalda abiline.bat**. Edaspidi uueneb abiline ise.
+Viimane versioon (2026.12.11.1) eemaldab abilise töökoja arvutitest. Hoidla on arhiveeritud.
